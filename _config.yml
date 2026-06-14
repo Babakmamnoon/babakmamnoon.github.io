@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
-  uri              : # URL
-  email            : "none@example.org" 
+  name             : "Babak Mamnoon, PhD"
+  pronouns         : "He/him"  
+  bio              : "Computational Chemist | Cheminformatics | Drug Discovery | Molecular Modeling | Computational Drug Design | AI-Driven Drug Discovery"
+  location         : "United States"
+  employer         : "Independent Researcher"
+  uri              : # https://www.linkedin.com/in/babak-mamnoon/
+  email            : "b.mamnoon@gmail.com" 
 
   # Academic websites
   academia         : # URL
